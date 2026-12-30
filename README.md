@@ -16,4 +16,4 @@ python3 scripts/render.py --out outputs --config-json '{"source": "input.jpg"}'
 
 ## License
 
-MIT (see [LICENSE](LICENSE); bundled fonts licensed under SIL OFL 1.1 in `assets/fonts/OFL.txt`).
+MIT (see [LICENSE](LICENSE)).

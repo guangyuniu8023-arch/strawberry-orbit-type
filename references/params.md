@@ -6,7 +6,7 @@
 | :--- | :--- | :--- | :--- | :--- |
 | `source` | `string` | 是 | — | 用户原图相对工作区路径（亦兼容 `photo` 或 `photos[0]`）。 |
 | `mask` | `string` | 否 | `null` | 可选前景遮罩相对路径（亦兼容 `subject_mask`）；省略时自动使用随包 `assets/seg_model.npz`。 |
-| `text` | `string[2]` | 否 | `["I LOVE SUMMER AFTERNOONS", "A moment worth keeping."]` | `[环绕主文案, 顶部等宽副标]`；亦支持单独传 `ribbon_text` / `subtitle`。 |
+| `text` | `string[2]` | 否 | `["I LOVE SUMMER AFTERNOONS", "A moment worth keeping."]` | `[环绕主文案, 顶部等宽副标]`，默认纯英文（与原片英文排版美学一致；亦支持单独传 `ribbon_text` / `subtitle`）。 |
 | `focus` | `number[2]` | 否 | `[0.50, 0.36]` | 原图构图焦点 `[fx, fy]`（0–1 归一化坐标），决定 3:4 裁切中心与微幅运镜基准。 |
 | `orbit_center` | `number[2]` | 否 | `[0.50, 0.59]` | 3D 椭圆字带中心（0–1 归一化坐标或像素坐标），默认落在胸肩处。 |
 | `radii` | `number[2]` | 否 | `[268.0, 85.2]` | 椭圆横纵半轴 `[rx, ry]`（像素）；默认 `ry = 0.318 * rx`。 |
